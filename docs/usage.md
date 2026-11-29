@@ -4,7 +4,7 @@
 
 ```sh
 brew tap 0xdoublesharp/tap
-brew search 0xdoublesharp/tap/
+brew tap-info 0xdoublesharp/tap
 ```
 
 Use `--cask` for desktop apps. The [package catalog](../README.md#packages) lists the full install commands and supported platforms.
