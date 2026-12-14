@@ -1,8 +1,8 @@
 class CopiedMd < Formula
   desc "Convert Markdown for the clipboard, terminal, and apps"
   homepage "https://github.com/0xdoublesharp/copied.md"
-  url "https://github.com/0xdoublesharp/copied.md/releases/download/v2.0.0/copied-md-2.0.0-macos-arm64.tar.gz"
-  sha256 "cbdbe5b9da36aa9ad495837b15bbd07e2946a6e7ddd642c0a78cb01b9fe1fca7"
+  url "https://github.com/0xdoublesharp/copied.md/releases/download/v2.1.0/copied-md-2.1.0-macos-arm64.tar.gz"
+  sha256 "b3c14047083b428d98e9f433aa0e4b564cd51ba42e35a1ad96ddd49305b0c909"
   license "MIT"
 
   depends_on arch: :arm64

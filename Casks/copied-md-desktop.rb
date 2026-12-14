@@ -1,6 +1,6 @@
 cask "copied-md-desktop" do
-  version "2.0.0"
-  sha256 "ec5c563ba337b3b5712e85df6829ce80b2c679a400e9ab79748a91fb9de9a63a"
+  version "2.1.0"
+  sha256 "94629d8a32fb14a9c1f092cc04a7d9925facb9453528d66e068f89ce2c848c77"
 
   url "https://github.com/0xdoublesharp/copied.md/releases/download/v#{version}/copied.md-#{version}-macos-arm64.app.zip"
   name "copied.md"
